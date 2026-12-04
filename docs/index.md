@@ -2,6 +2,7 @@
 
 Lista wszystkich dni:
 
+- [2026-12-04](days/2026-12-04.md) — usunięto 2957 domen
 - [2026-12-03](days/2026-12-03.md) — usunięto 2627 domen
 - [2026-12-02](days/2026-12-02.md) — usunięto 2312 domen
 - [2026-11-30](days/2026-11-30.md) — usunięto 2750 domen
