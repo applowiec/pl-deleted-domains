@@ -2,6 +2,7 @@
 
 Lista wszystkich dni, dla których opublikowano usunięte domeny:
 
+- [2027-01-01](./2027-01-01.md) — usunięto 2384 domen
 - [2026-12-31](./2026-12-31.md) — usunięto 2720 domen
 - [2026-12-30](./2026-12-30.md) — usunięto 2109 domen
 - [2026-12-29](./2026-12-29.md) — usunięto 1945 domen
